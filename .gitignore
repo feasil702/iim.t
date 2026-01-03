@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+.env
+env/
+.venv/
+venv/
+
+# Django runtime artifacts
+db.sqlite3
+media/
+staticfiles/
+
+# Vercel local project files
+.vercel/
+
+# Build tools
+tailwindcss
